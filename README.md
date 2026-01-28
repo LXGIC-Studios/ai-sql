@@ -1,5 +1,11 @@
 # @lxgicstudios/ai-sql
 
+[![npm version](https://img.shields.io/npm/v/@lxgicstudios/ai-sql.svg)](https://www.npmjs.com/package/@lxgicstudios/ai-sql)
+[![npm downloads](https://img.shields.io/npm/dm/@lxgicstudios/ai-sql.svg)](https://www.npmjs.com/package/@lxgicstudios/ai-sql)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+AI-powered natural language to SQL converter. Just describe what you want.
+
 Convert natural language to SQL queries. Just describe what you want.
 
 ## Install
